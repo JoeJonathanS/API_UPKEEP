@@ -1,0 +1,28 @@
+info:
+  name: OIL_PALM_TREE_CENSUS_MONTHLY
+  type: http
+  seq: 14
+
+http:
+  method: POST
+  url: "{{base_url}}/api/report-per-module/report-oil-palm-tree-census-monthly"
+  body:
+    type: multipart-form
+    data:
+      - name: EstateCode
+        type: text
+        value: MP
+      - name: DivisionCode
+        type: text
+        value: Div.III
+      - name: TransactionDate
+        type: text
+        value: 2025-10-23
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
