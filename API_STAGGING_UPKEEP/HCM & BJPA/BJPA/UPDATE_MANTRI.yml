@@ -42,6 +42,9 @@ http:
       - name: External_Jlh_BJPA
         type: text
         value: "65"
+      - name: SumberBJPAEksternal
+        type: text
+        value: Pantai Cermin
       - name: MantriEmployeeID
         type: text
         value: "0012345"

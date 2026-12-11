@@ -81,6 +81,9 @@ http:
       - name: Blocks[0][LuasHCM]
         type: text
         value: "123"
+      - name: Blocks[0][Dosis]
+        type: text
+        value: "10.50"
       - name: Blocks[1][BlockID]
         type: text
         value: BlockID2
@@ -96,6 +99,9 @@ http:
       - name: Blocks[1][LuasHCM]
         type: text
         value: "1234"
+      - name: Blocks[1][Dosis]
+        type: text
+        value: "10.50"
   auth: inherit
 
 settings:
