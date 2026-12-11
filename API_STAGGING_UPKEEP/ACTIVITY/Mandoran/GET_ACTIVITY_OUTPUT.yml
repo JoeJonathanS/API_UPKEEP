@@ -5,26 +5,25 @@ info:
 
 http:
   method: GET
-  url: "{{base_url}}/api/activities/get-activity-output/?EstateID=C1CFE70B-5CD4-419A-B5E7-76358B16EE14&date=2026-05-28&assignee_id=1605247&DivisionCode=Div.II"
+  url: "{{base_url}}/api/activities/get-activity-output/?EstateID=BBBC7F2E-E478-47D1-A9B7-DC4A479ABA65&date=2026-11-26&assignee_id=2012218&DivisionCode=Div.IV&is_consolidation=1"
   params:
     - name: EstateID
-      value: C1CFE70B-5CD4-419A-B5E7-76358B16EE14
+      value: BBBC7F2E-E478-47D1-A9B7-DC4A479ABA65
       type: query
     - name: date
-      value: 2026-05-28
+      value: 2026-11-26
       type: query
     - name: assignee_id
-      value: "1605247"
+      value: "2012218"
       type: query
       description: User EmployeeNumber
     - name: DivisionCode
-      value: Div.II
+      value: Div.IV
       type: query
     - name: is_consolidation
       value: "1"
       type: query
       description: 1 if get data for consolidation. provide work summary
-      disabled: true
   auth: inherit
 
 settings:
@@ -32,3 +31,4 @@ settings:
   timeout: 0
   followRedirects: true
   maxRedirects: 5
+  forwardAuthorizationHeader: true

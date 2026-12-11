@@ -5,10 +5,10 @@ info:
 
 http:
   method: GET
-  url: "{{base_url}}/api/activities/list-consolidation-result-assistant?EstateCode=BB&WorkingDivisionCode=Div.IV&date=2026-01-15&is_verified_mandor=1"
+  url: "{{base_url}}/api/activities/list-consolidation-result-assistant?EstateCode=AL&WorkingDivisionCode=Div.IV&date=2026-11-26&is_verified_mandor=1"
   params:
     - name: EstateCode
-      value: BB
+      value: AL
       type: query
       description: User Estate Code (mandatory)
     - name: WorkingDivisionCode
@@ -16,7 +16,7 @@ http:
       type: query
       description: User Working Division Code (mandatory)
     - name: date
-      value: 2026-01-15
+      value: 2026-11-26
       type: query
       description: Transaction date (mandatory)
     - name: is_verified_mandor
@@ -29,3 +29,4 @@ settings:
   timeout: 0
   followRedirects: true
   maxRedirects: 5
+  forwardAuthorizationHeader: true

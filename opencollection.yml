@@ -24,11 +24,11 @@ request:
     - name: base_url_socfin
       value: http://smashapisvr.socfin.co.id/api/smash-up/dev
     - name: token
-      value: 540f2f6c96048b12e52f5a6b3dfc9fe3.475878016d271c63411c833fec1b26d9
+      value: c69343084ed1bcf8ec6ac749bf9600c0.66d97aae486d67a06fba03523b9cef65
     - name: base_url_socfin
       value: http://smashapisvr.socfin.co.id/api/smash-up/qa
     - name: ou
-      value: AL
+      value: BB
     - name: request_date
       value: 2025-05-31
   scripts:
